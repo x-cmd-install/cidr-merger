@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1686208,
       "digest": null,
-      "download_count": 255,
+      "download_count": 256,
       "created_at": "2022-03-03T09:18:38Z",
       "updated_at": "2022-03-03T09:18:38Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-darwin-amd64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1803330,
       "digest": null,
-      "download_count": 291,
+      "download_count": 292,
       "created_at": "2022-03-03T09:18:38Z",
       "updated_at": "2022-03-03T09:18:38Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-darwin-arm64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1634304,
       "digest": null,
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2022-03-03T09:18:38Z",
       "updated_at": "2022-03-03T09:18:38Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-dragonfly-amd64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1429504,
       "digest": null,
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2022-03-03T09:18:38Z",
       "updated_at": "2022-03-03T09:18:38Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-freebsd-386"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1650688,
       "digest": null,
-      "download_count": 38,
+      "download_count": 39,
       "created_at": "2022-03-03T09:18:38Z",
       "updated_at": "2022-03-03T09:18:38Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-freebsd-amd64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1343488,
       "digest": null,
-      "download_count": 63,
+      "download_count": 64,
       "created_at": "2022-03-03T09:18:38Z",
       "updated_at": "2022-03-03T09:18:39Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-linux-386"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1462272,
       "digest": null,
-      "download_count": 71925,
+      "download_count": 71971,
       "created_at": "2022-03-03T09:18:38Z",
       "updated_at": "2022-03-03T09:18:39Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-linux-amd64"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 1507328,
       "digest": null,
-      "download_count": 26,
+      "download_count": 27,
       "created_at": "2022-03-03T09:18:39Z",
       "updated_at": "2022-03-03T09:18:39Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-linux-arm5"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 1507328,
       "digest": null,
-      "download_count": 34,
+      "download_count": 35,
       "created_at": "2022-03-03T09:18:39Z",
       "updated_at": "2022-03-03T09:18:39Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-linux-arm6"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 1572864,
       "digest": null,
-      "download_count": 242,
+      "download_count": 243,
       "created_at": "2022-03-03T09:18:39Z",
       "updated_at": "2022-03-03T09:18:39Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-linux-arm64"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 1507328,
       "digest": null,
-      "download_count": 30,
+      "download_count": 31,
       "created_at": "2022-03-03T09:18:39Z",
       "updated_at": "2022-03-03T09:18:39Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-linux-arm7"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 1507328,
       "digest": null,
-      "download_count": 23,
+      "download_count": 24,
       "created_at": "2022-03-03T09:18:39Z",
       "updated_at": "2022-03-03T09:18:40Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-linux-arm8"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 1638400,
       "digest": null,
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2022-03-03T09:18:39Z",
       "updated_at": "2022-03-03T09:18:40Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-linux-mips-hard"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 1638400,
       "digest": null,
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2022-03-03T09:18:40Z",
       "updated_at": "2022-03-03T09:18:40Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-linux-mips-soft"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 1703936,
       "digest": null,
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2022-03-03T09:18:40Z",
       "updated_at": "2022-03-03T09:18:40Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-linux-mips64-hard"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 1703936,
       "digest": null,
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2022-03-03T09:18:40Z",
       "updated_at": "2022-03-03T09:18:40Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-linux-mips64-soft"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 1703936,
       "digest": null,
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2022-03-03T09:18:40Z",
       "updated_at": "2022-03-03T09:18:40Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-linux-mips64le-hard"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 1703936,
       "digest": null,
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2022-03-03T09:18:40Z",
       "updated_at": "2022-03-03T09:18:41Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-linux-mips64le-soft"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 1638400,
       "digest": null,
-      "download_count": 43,
+      "download_count": 44,
       "created_at": "2022-03-03T09:18:40Z",
       "updated_at": "2022-03-03T09:18:41Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-linux-mipsle-hard"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 1638400,
       "digest": null,
-      "download_count": 26,
+      "download_count": 27,
       "created_at": "2022-03-03T09:18:40Z",
       "updated_at": "2022-03-03T09:18:41Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-linux-mipsle-soft"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 1413120,
       "digest": null,
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2022-03-03T09:18:41Z",
       "updated_at": "2022-03-03T09:18:41Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-netbsd-386"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 1630208,
       "digest": null,
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2022-03-03T09:18:41Z",
       "updated_at": "2022-03-03T09:18:41Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-netbsd-amd64"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 1437696,
       "digest": null,
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2022-03-03T09:18:41Z",
       "updated_at": "2022-03-03T09:18:41Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-openbsd-386"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 1654784,
       "digest": null,
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2022-03-03T09:18:41Z",
       "updated_at": "2022-03-03T09:18:42Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-openbsd-amd64"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 1489408,
       "digest": null,
-      "download_count": 146,
+      "download_count": 148,
       "created_at": "2022-03-03T09:18:41Z",
       "updated_at": "2022-03-03T09:18:42Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-windows-386.exe"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 1604096,
       "digest": null,
-      "download_count": 837,
+      "download_count": 839,
       "created_at": "2022-03-03T09:18:41Z",
       "updated_at": "2022-03-03T09:18:42Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-windows-amd64.exe"
