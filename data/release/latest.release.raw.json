@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1686208,
       "digest": null,
-      "download_count": 257,
+      "download_count": 260,
       "created_at": "2022-03-03T09:18:38Z",
       "updated_at": "2022-03-03T09:18:38Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-darwin-amd64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1803330,
       "digest": null,
-      "download_count": 298,
+      "download_count": 299,
       "created_at": "2022-03-03T09:18:38Z",
       "updated_at": "2022-03-03T09:18:38Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-darwin-arm64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1634304,
       "digest": null,
-      "download_count": 25,
+      "download_count": 26,
       "created_at": "2022-03-03T09:18:38Z",
       "updated_at": "2022-03-03T09:18:38Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-dragonfly-amd64"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1462272,
       "digest": null,
-      "download_count": 72298,
+      "download_count": 72358,
       "created_at": "2022-03-03T09:18:38Z",
       "updated_at": "2022-03-03T09:18:39Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-linux-amd64"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 1572864,
       "digest": null,
-      "download_count": 243,
+      "download_count": 245,
       "created_at": "2022-03-03T09:18:39Z",
       "updated_at": "2022-03-03T09:18:39Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-linux-arm64"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 1604096,
       "digest": null,
-      "download_count": 845,
+      "download_count": 846,
       "created_at": "2022-03-03T09:18:41Z",
       "updated_at": "2022-03-03T09:18:42Z",
       "browser_download_url": "https://github.com/zhanhb/cidr-merger/releases/download/v1.1.3/cidr-merger-windows-amd64.exe"
